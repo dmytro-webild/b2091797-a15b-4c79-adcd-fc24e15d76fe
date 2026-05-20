@@ -66,7 +66,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-woman-working-digital-monitors_23-2148910247.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-woman-working-digital-monitors_23-2148910247.jpg?_wi=1"
       imageAlt="Digital automation agency workflow"
       mediaAnimation="slide-up"
       avatars={[
@@ -136,7 +136,7 @@ export default function LandingPage() {
           title: "Growth Rate",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/teleworker-home-office-gathering-information-from-internet-seminar_482257-119301.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/teleworker-home-office-gathering-information-from-internet-seminar_482257-119301.jpg?_wi=1"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
@@ -160,7 +160,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-biorobots-concept_23-2149524379.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-working-digital-monitors_23-2148910247.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-working-digital-monitors_23-2148910247.jpg?_wi=2",
           imageAlt: "social media automation concept",
         },
         {
@@ -175,7 +175,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/young-business-colleagues-using-computer-while-working-together-office_637285-2676.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/teleworker-home-office-gathering-information-from-internet-seminar_482257-119301.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/teleworker-home-office-gathering-information-from-internet-seminar_482257-119301.jpg?_wi=2",
           imageAlt: "social media automation concept",
         },
         {
@@ -190,7 +190,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/anthropomorphic-robot-that-performs-regular-human-job_23-2151061701.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-man-sitting-cafe-table-using-tablet_1262-969.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-man-sitting-cafe-table-using-tablet_1262-969.jpg?_wi=1",
           imageAlt: "social media automation concept",
         },
       ]}
@@ -268,7 +268,7 @@ export default function LandingPage() {
           name: "Sarah Johnson",
           role: "CEO",
           testimonial: "Invonext transformed our manual processes into a fully automated system.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-man-sitting-cafe-table-using-tablet_1262-969.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-man-sitting-cafe-table-using-tablet_1262-969.jpg?_wi=2",
         },
         {
           id: "2",
