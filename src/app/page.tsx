@@ -176,12 +176,12 @@ export default function LandingPage() {
 
   <div id="contact" data-section="contact">
       <ContactCenter
-      useInvertedBackground={false}
-      background={{ variant: "plain" }}
       tag="Ready to Start?"
       title="Join Our Automation Journey"
       description="Get in touch and let's build your digital presence together."
       buttons={[{ text: "Start Scaling Now", href: "#contact" }]}
+      background={{ variant: "plain" }}
+      useInvertedBackground={false}
     />
   </div>
 
