@@ -38,6 +38,7 @@ export default function LandingPage() {
         { name: "Contact", id: "contact" },
       ]}
       brandName="Invonext"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyAfE25HQaib5WJvqiDrcfY4oP/uploaded-1779244424490-860tnq6s.png"
     />
   </div>
 
@@ -190,6 +191,7 @@ export default function LandingPage() {
       logoText="Invonext"
       leftLink={{ text: "Privacy Policy", href: "#" }}
       rightLink={{ text: "Contact Us", href: "#contact" }}
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyAfE25HQaib5WJvqiDrcfY4oP/uploaded-1779244424490-860tnq6s.png"
     />
   </div>
       </ReactLenis>
