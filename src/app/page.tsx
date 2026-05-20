@@ -38,6 +38,7 @@ export default function LandingPage() {
         { name: "Contact", id: "contact" },
       ]}
       brandName="Invonext"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyAfE25HQaib5WJvqiDrcfY4oP/uploaded-1779244424490-860tnq6s.png"
     />
   </div>
 
@@ -176,12 +177,12 @@ export default function LandingPage() {
 
   <div id="contact" data-section="contact">
       <ContactCenter
+      useInvertedBackground={false}
+      background={{ variant: "plain" }}
       tag="Ready to Start?"
       title="Join Our Automation Journey"
       description="Get in touch and let's build your digital presence together."
-      buttons={[{ text: "Start Scaling Now", href: "#contact" }]}
-      background={{ variant: "plain" }}
-      useInvertedBackground={false}
+      buttonText="Start Scaling Now"
     />
   </div>
 
@@ -190,6 +191,7 @@ export default function LandingPage() {
       logoText="Invonext"
       leftLink={{ text: "Privacy Policy", href: "#" }}
       rightLink={{ text: "Contact Us", href: "#contact" }}
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyAfE25HQaib5WJvqiDrcfY4oP/uploaded-1779244424490-860tnq6s.png"
     />
   </div>
       </ReactLenis>
